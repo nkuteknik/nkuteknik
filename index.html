@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172d43">
+<meta name="description" content="Layanan teknik dan konstruksi NKU Teknik - Nusa Karya Utama.">
+<link rel="manifest" href="manifest.webmanifest">
+<title>NKU Teknik</title>
+<style>
+:root{--navy:#172d43;--gold:#d6a94d;--paper:#f4f6f8;--ink:#1c2935}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink)}
+header{background:linear-gradient(135deg,var(--navy),#294c68);color:#fff;padding:22px 18px 30px;border-radius:0 0 26px 26px}
+.brand{display:flex;align-items:center;gap:11px}.logo{width:46px;height:46px;border-radius:13px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:900;font-size:18px}
+.brand small{display:block;color:#e8c979;letter-spacing:1.5px;margin-top:3px}
+.hero{padding:28px 0 8px}.hero h1{font-size:29px;line-height:1.15;margin:0 0 10px}.hero p{color:#dbe5ed;line-height:1.55;margin:0}
+.wrap{max-width:720px;margin:auto;padding:0 16px}.section{padding:22px 0}.section h2{font-size:20px;margin:0 0 14px}
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.service{background:white;border:1px solid #e5e9ed;border-radius:16px;padding:16px;min-height:112px;box-shadow:0 3px 12px #10283b0a}
+.symbol{font-size:25px;margin-bottom:9px}.service b{display:block;margin-bottom:5px}.service span{font-size:12px;color:#687786;line-height:1.4}
+.card{background:white;border:1px solid #e5e9ed;border-radius:18px;padding:17px;box-shadow:0 3px 12px #10283b0a}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 6px}input,select,textarea{width:100%;padding:12px;border:1px solid #d6dde4;border-radius:10px;font-size:15px;background:#fff;color:var(--ink)}
+textarea{min-height:86px;resize:vertical}.btn{display:block;text-align:center;text-decoration:none;border:0;border-radius:12px;padding:14px 16px;font-size:15px;font-weight:700;cursor:pointer;width:100%;margin-top:14px}
+.primary{background:var(--gold);color:#172d43}.note{font-size:12px;color:#697887;line-height:1.5;margin-top:10px}
+footer{text-align:center;padding:24px 12px 32px;color:#6b7782;font-size:12px}.pill{display:inline-block;background:#294c68;color:#fff;padding:7px 11px;border-radius:30px;font-size:11px;letter-spacing:.5px;margin-top:16px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><div class="logo">NKU</div><div><strong>NKU TEKNIK</strong><small>NUSA KARYA UTAMA</small></div></div>
+  <div class="hero"><span class="pill">LAYANAN TEKNIK & KONSTRUKSI</span><h1>Solusi pekerjaan teknik untuk kebutuhan Anda.</h1><p>Konsultasikan kebutuhan pekerjaan rumah, bangunan, dan instalasi bersama NKU Teknik.</p></div>
+</div></header>
+<main class="wrap">
+  <section class="section"><h2>Layanan Kami</h2>
+    <div class="services">
+      <div class="service"><div class="symbol">🚿</div><b>Instalasi Air</b><span>Perpipaan dan kebutuhan saluran air.</span></div>
+      <div class="service"><div class="symbol">🏠</div><b>Baja Ringan</b><span>Pemasangan rangka atap baja ringan.</span></div>
+      <div class="service"><div class="symbol">🚪</div><b>Tralis & Pagar</b><span>Pembuatan dan pemasangan tralis serta pagar.</span></div>
+      <div class="service"><div class="symbol">🏗️</div><b>Kanopi</b><span>Pembuatan dan pemasangan kanopi.</span></div>
+      <div class="service"><div class="symbol">🔧</div><b>Perbaikan Teknik</b><span>Pekerjaan perbaikan sesuai kebutuhan.</span></div>
+      <div class="service"><div class="symbol">📐</div><b>Konsultasi Pekerjaan</b><span>Diskusikan kebutuhan dan perkiraan pekerjaan.</span></div>
+    </div>
+  </section>
+  <section class="section"><h2>Ajukan Pemesanan</h2>
+    <div class="card">
+      <form id="orderForm">
+        <label for="nama">Nama pelanggan</label><input id="nama" required placeholder="Nama Anda">
+        <label for="hp">Nomor WhatsApp</label><input id="hp" required inputmode="tel" placeholder="08xxxxxxxxxx">
+        <label for="layanan">Jenis layanan</label>
+        <select id="layanan" required><option value="">Pilih layanan</option><option>Instalasi air</option><option>Baja ringan</option><option>Tralis dan pagar</option><option>Kanopi</option><option>Perbaikan teknik</option><option>Konsultasi pekerjaan lainnya</option></select>
+        <label for="lokasi">Lokasi pekerjaan</label><input id="lokasi" required placeholder="Kecamatan/kota lokasi pekerjaan">
+        <label for="detail">Keterangan pekerjaan</label><textarea id="detail" placeholder="Ceritakan kebutuhan pekerjaan Anda"></textarea>
+        <button class="btn primary" type="submit">Kirim permintaan melalui WhatsApp</button>
+      </form>
+      <p class="note">Permintaan pemesanan akan diteruskan ke WhatsApp NKU Teknik.</p>
+    </div>
+  </section>
+  <section class="section"><div class="card"><h2 style="margin-top:0">Mengapa NKU Teknik?</h2><p style="line-height:1.6;margin-bottom:0">Kami membantu pelanggan mengomunikasikan kebutuhan pekerjaan dengan jelas, mulai dari konsultasi awal hingga pembahasan penawaran pekerjaan.</p></div></section>
+</main>
+<footer>© NKU Teknik · Nusa Karya Utama</footer>
+<script>
+const COMPANY_WHATSAPP = "62895377344666";
+document.getElementById('orderForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const message = `Permintaan pekerjaan NKU Teknik\nNama: ${v('nama')}\nWhatsApp pelanggan: ${v('hp')}\nLayanan: ${v('layanan')}\nLokasi: ${v('lokasi')}\nKeterangan: ${v('detail')}`;
+  window.open(`https://wa.me/${COMPANY_WHATSAPP}?text=${encodeURIComponent(message)}`,'_blank');
+});
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+}
+</script>
+</body></html>
